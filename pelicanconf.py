@@ -41,8 +41,8 @@ PREFACE_SKILLS = (
     "Linux (Debian, AlmaLinux, ArchLinux)",
 )
 PREFACE_NOW_LABEL = 'Now'           # optional, defaults to 'Now'
-PREFACE_NOW = "Improved TouchSigner. Read my new article about it."
-PREFACE_LATER_LABEL = 'Later'           # optional, defaults to 'Later''
+PREFACE_NOW = "Released [Branchwide](https://github.com/dhitchenor/branchwide). Read the [article](https://dale.hitchenor.com/different-workflows-and-branchwide.html)"
+PREFACE_LATER_LABEL = 'Later'       # optional, defaults to 'Later''
 PREFACE_LATER = "Building a user submitted database for verifying apps"
 PREFACE_PROJECTS_LABEL = 'Notable Projects'
 PREFACE_PROJECTS = (
@@ -50,15 +50,19 @@ PREFACE_PROJECTS = (
     ("Disroot Android App - Disroot Ecosystem Companion App", "https://git.disroot.org/disroot/disapp"),
     ("Pelican Typst Plugin", "https://github.com/dhitchenor/pelican-typst"),
     ("Meridian Theme for Pelican", "https://github.com/dhitchenor/pelican-meridian-theme"),
+    ("Branchwide - Multi-branch Git", "https://github.com/dhitchenor/branchwide"),
     ("rper - Recursive UNIX Permissions Utility", "https://github.com/dhitchenor/rper"),
     ("EcCal - Diary and Calendar", "https://github.com/dhitchenor/eccal"),
     ("Shutdown GUI - Auto-shutdown utility for Linux", "https://github.com/dhitchenor/shutdowngui"),
-    ("TouchSigner - Write your Signature with your Touchpad [fork]", "https://github.com/dhitchenor/shutdowngui"),
+    ("TouchSigner - Write your Signature with your Touchpad [fork]", "https://github.com/dhitchenor/touchsigner"),
 )
 PREFACE_PROJECTS_LINES = 9
 
 DISPLAY_PAGES_ON_MENU = True
 # MENUITEMS = (("About", "about/"),)
+
+SIDEBAR_PINNED = True
+SIDEBAR_PINNED_COUNT = 1
 
 SOCIAL = (
     ("Github", "https://github.com/dhitchenor"),
